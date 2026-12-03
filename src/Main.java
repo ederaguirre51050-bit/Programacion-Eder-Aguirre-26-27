@@ -17,8 +17,18 @@ void main() {
 public static void registrarJugador() {
     System.out.println("De que rol es el jugador que vas a añadir?");
     String rolString = dc.next().toLowerCase();
-    if (roles.contains(Roles.delantero)) {
-        registrarDelantero(rolString);
+    if (roles.contains(rolString)) {
+        switch (rolString){
+            case "delantero": registrarDelantero(rolString);
+            break;
+            case "defensa":
+                break;
+            case "centrocampista":
+                break;
+            case "portero":
+                break;
+            default: Syste
+        }
     }
 
 
